@@ -5,7 +5,7 @@ Rules for starting an interactive sub-agent with `hc`. The pi-in-go option runs 
 The procedure is `skills/hc-subagent/SKILL.md`. Install the package so PiG can load it:
 
 ```sh
-pig install git:https://github.com/TuBui/hc-subagent.git
+pig install git:https://github.com/anhtubui/hc-subagent.git
 ```
 
 ## pi-in-go agent option

@@ -6,7 +6,7 @@
   "keywords": ["pig-package", "pi-package", "hc", "pi-in-go"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TuBui/hc-subagent.git"
+    "url": "git+https://github.com/anhtubui/hc-subagent.git"
   },
   "pi": {
     "skills": ["skills/hc-subagent"]
