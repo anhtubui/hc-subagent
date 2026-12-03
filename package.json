@@ -1,0 +1,14 @@
+{
+  "name": "hc-subagent",
+  "version": "1.0.0",
+  "description": "Rules for starting an interactive sub-agent with hc. The pi-in-go option runs pig.",
+  "license": "MIT",
+  "keywords": ["pig-package", "pi-package", "hc", "pi-in-go"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TuBui/hc-subagent.git"
+  },
+  "pi": {
+    "skills": ["skills/hc-subagent"]
+  }
+}
