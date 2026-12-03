@@ -2,7 +2,21 @@
 
 Rules for starting an interactive sub-agent with `hc`. The pi-in-go option runs [`pig`](https://pi-in-go.dev).
 
-The procedure is `skills/hc-subagent/SKILL.md`. Install the package so PiG can load it:
+The procedure is `skills/hc-subagent/SKILL.md`.
+
+## Install in Grok Build
+
+The repository root is a plugin. Grok reads `skills/hc-subagent/SKILL.md` from it.
+
+```sh
+grok plugin install anhtubui/hc-subagent --trust
+```
+
+Without `--trust`, Grok prints the source and stops. Start a new session, or press `r` in `/plugins`, and run `/hc-subagent`.
+
+In the terminal UI, open `/plugins`, press `a`, and enter `anhtubui/hc-subagent`.
+
+## Install in PiG
 
 ```sh
 pig install git:https://github.com/anhtubui/hc-subagent.git
